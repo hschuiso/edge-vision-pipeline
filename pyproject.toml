@@ -12,8 +12,8 @@ license = "MIT"
 license-files = ["LICENSE"]
 authors = [{ name = "Robin" }]
 dependencies = [
-    "rtsp-supervisor[opencv] @ git+https://github.com/RobinChiHsu/rtsp-supervisor@v0.1.0",
-    "typed-mqtt-bus[aiomqtt] @ git+https://github.com/RobinChiHsu/typed-mqtt-bus@v0.1.0",
+    "rtsp-supervisor[opencv] @ git+https://github.com/hschuiso/rtsp-supervisor@v0.1.0",
+    "typed-mqtt-bus[aiomqtt] @ git+https://github.com/hschuiso/typed-mqtt-bus@v0.1.0",
     "aiosqlite>=0.20",
     "asyncpg>=0.29",
     "fastapi>=0.115",

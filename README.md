@@ -1,14 +1,14 @@
 # edge-vision-pipeline
 
-[![ci](https://github.com/RobinChiHsu/edge-vision-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/RobinChiHsu/edge-vision-pipeline/actions/workflows/ci.yml)
+[![ci](https://github.com/hschuiso/edge-vision-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/hschuiso/edge-vision-pipeline/actions/workflows/ci.yml)
 
 A video analytics service that watches RTSP cameras, detects and tracks objects, applies spatial
 rules such as "someone crossed the doorway" or "something stayed in the restricted area", and
 publishes the resulting events through a REST API, a WebSocket stream and MQTT.
 
 It is built on two small libraries developed alongside it:
-[rtsp-supervisor](https://github.com/RobinChiHsu/rtsp-supervisor) for resilient stream ingest and
-[typed-mqtt-bus](https://github.com/RobinChiHsu/typed-mqtt-bus) for typed messaging.
+[rtsp-supervisor](https://github.com/hschuiso/rtsp-supervisor) for resilient stream ingest and
+[typed-mqtt-bus](https://github.com/hschuiso/typed-mqtt-bus) for typed messaging.
 
 ![Live events from the docker compose demo](docs/demo.gif)
 
